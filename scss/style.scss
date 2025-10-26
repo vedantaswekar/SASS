@@ -1,0 +1,39 @@
+$primary-color: blue;
+$text-color: darkgray;
+
+@mixin layout{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+body{
+    @include layout();
+    height: 90vh;
+    background-color: rgb(235, 235, 235);
+}
+
+// h1{
+//     @include layout();
+// }
+.card{
+    width: 300px;
+    &-header{
+        background-color: $primary-color;
+        h2{
+            margin: 0;
+        }
+        @include layout();
+        height: 150px;
+    }
+ &-content{
+    padding: 5px;
+      p{
+        color:$text-color;
+      } 
+      h2{
+        margin: 0;
+      }
+    }
+    
+}
